@@ -1,0 +1,590 @@
+---
+import Productitem from "../components/Productitem.astro";
+
+
+---
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop.co</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css" integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+        <nav>
+        <div class="container">
+          <section id="title">
+            <div>Shop.co</div>
+          </section>
+        
+          <section id="links">
+            <ul>
+              <li><a href="#">Shop</a></li>
+              <li><a href="#">On Sale</a></li>
+              <li><a href="#">New Arrivals</a></li>
+              <li><a href="#">Brands</a></li>
+            </ul>
+          </section>
+          <section id="search">
+            <input type="search" placeholder="Search..." />
+          </section>
+          <section id="icons">
+            <ul>
+              <li><a href="#"><img src="/shopping-cart.png" alt="favicon" /></a></li>
+              <li><a href="#"><img src="/user.png" alt="user" /></a></li>
+            </ul>
+          </section>
+          </div>
+        </nav>
+        <header>
+            <div class="container">
+            <section>
+                <section id="header-title">
+                    <h1>Find clothes that matches your style</h1>
+                    <small>browse through our diverse range of melticulously crafted garments,designed to bring out your individually and cater to your sense of style</small>
+                    <div>
+                    <button id = "header-title-btn"><a href="#"></a>Shop now</button>
+                    </div>
+                </section>
+                 <section id="header-stats">
+                <ul>
+                    <li>
+                        <strong>200+</strong>
+                        <small>International Brands</small>
+                    </li>
+                    <li>
+                        <strong>2,000+</strong>
+                        <small>High Quality Products</small>
+                    </li>
+                    <li>
+                        <strong>30,000+</strong>
+                        <small>Happy Customers</small>
+                    </li>
+                </ul>
+                </section>
+            </section>
+            <section id="header-img">
+                <img src="/bg model (1).png" alt="">
+            </section>
+            </div>
+        </header>
+
+        <section id="brands">
+            <div class="container">
+                <img src="UNIQLO.png" alt="">
+                <img src="public/louis_vuitton.png" alt="">
+                <img src="public/nike.png" alt="">
+                <img src="public/zara.png" alt="">
+                <img src="public/hm.png" alt="">
+            </div>
+        </section>
+        
+        <section id="new-arrivals">
+            <div class="container">
+            <h2>New Arrivals</h2>
+            <section id="new-arrivals-list">
+            <Productitem name="Product Name" price="$99" star="4.8" img="/placeholder-200x200.jpg"/>
+            <Productitem name="Product Name" price="$99" star="4.8" img="/placeholder-200x200.jpg"/>
+            <Productitem name="Product Name" price="$99" star="4.8" img="/placeholder-200x200.jpg"/>
+            <Productitem name="Product Name" price="$99" star="4.8" img="/placeholder-200x200.jpg"/>
+            </section>
+        </section>
+
+        <section id="dress-style">
+            <div class="container">
+                <h2>Browse By Dress Style</h2>
+                    <section id="dress-style-list">
+                        <div id="dress-style-list-casual" class="dress-style-list-item">
+                            <strong>Casual</strong>
+                        <!--img src="/placeholder-400x400.png" alt=""!-->
+                        </div>
+                        <div id="dress-style-list-formal" class="dress-style-list-item">
+                            <strong>Formal</strong>
+                    <!--img src="/placeholder-400x400.png" alt=""!-->
+                        </div>
+                        <div id="dress-style-list-party" class="dress-style-list-item">
+                            <strong>Party</strong>
+                    <!--img src="/placeholder-400x400.png" alt=""!-->
+                        </div>
+                        <div id="dress-style-list-gym" class="dress-style-list-item">
+                            <strong>Gym</strong>
+                    <!--img src="/placeholder-400x400.png" alt=""!-->
+                        </div>
+                    </section>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <div class="container">
+            <h2>Our happy customers</h2>
+            <section id="reviews-items">
+                <section class="reviews-items-list">
+                    <small>⭐⭐⭐⭐⭐</small>
+                    <h2>Sarah M.</h2>
+                    <p>"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations.”</p>
+                </section>
+                <section class="reviews-items-list">
+                    <small>⭐⭐⭐⭐⭐</small>
+                    <h2>Alex K.</h2>
+                    <p>"Finding clothes that align with my personal style used to be a challenge until I discovered Shop.co. The range of options they offer is truly remarkable, catering to a variety of tastes and occasions.”</p>
+                </section>
+                <section class="reviews-items-list">
+                    <small>⭐⭐⭐⭐⭐</small>
+                    <h2>Jame L.</h2>
+                    <p>"As someone who's always on the lookout for unique fashion pieces, I'm thrilled to have stumbled upon Shop.co. The selection of clothes is not only diverse but also on-point with the latest trends.”</p>
+                </section>
+            </section>
+            </div>
+        </section>
+
+        <section id="news-letter">
+            <div class="container">
+            <p>Stay up to date about our<br> lastest offer</p>
+                    <form>
+                        <input type="email" placeholder="Enter your email address">
+                        <button>Subscribe to Newsletter</button>
+                    </form>
+            </div>
+        </section>
+
+    <footer>
+        <div class="container">
+        <section id="footer-top">
+            <section id="footer-brands">
+                <strong>SHOP.CO</strong>
+                <p>We have clothes that suits your style and <br> which you’re proud to wear. From <br> women to men.</p>
+            <section>
+                <a href=""><img src="https://placehold.co/50x50" alt=""></a>
+                <a href=""><img src="https://placehold.co/50x50" alt=""></a>
+                <a href=""><img src="https://placehold.co/50x50" alt=""></a>
+                <a href=""><img src="https://placehold.co/50x50" alt=""></a>
+            </section>
+        </section>
+
+        <section id="footer-links">
+            <section>
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Features</a></li>
+                    <li><a href="">Works</a></li>
+                    <li><a href="">Career</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="">Customer Support</a></li>
+                    <li><a href="">Delivery Details</a></li>
+                    <li><a href="">Terms & Conditions</a></li>
+                    <li><a href="">Privacy Policy</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Faq</h3>
+                <ul>
+                    <li><a href="">Account</a></li>
+                    <li><a href="">Mange Deliveries</a></li>
+                    <li><a href="">Orders</a></li>
+                    <li><a href="">Payments</a></li>
+                </ul>
+            </section>
+            <section>
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="">Free eBooks</a></li>
+                    <li><a href="">Development Tutorial</a></li>
+                    <li><a href="">How to - Blog</a></li>
+                    <li><a href="">Youtube Playlist</a></li>
+                </ul>
+            </section>
+        </section>
+        </section>
+
+        <section id="footer-bottom">
+            <p>Shop.co © 2000-2025,All Rights Reserved</p>
+            <section>
+                <ul>
+                    <li><img src="https://placehold.co/30x30" alt=""></li>
+                    <li><img src="https://placehold.co/30x30" alt=""></li>
+                    <li><img src="https://placehold.co/30x30" alt=""></li>
+                    <li><img src="https://placehold.co/30x30" alt=""></li>
+                </ul>
+            </section>
+        </section>
+        </div>
+    </footer>
+
+    <main>
+      <slot />
+    </main>
+  </body>
+</html>
+
+
+<style>
+    .container{
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    nav .container{
+        display: flex;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        gap: 1rem;
+    }
+
+    #title{
+        font-weight: bold;
+        font-size: 2rem;
+        text-transform: uppercase;
+    }
+
+    #links ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+    }
+
+    #links ul li {
+    list-style: none;
+    }
+
+    #links ul li a {
+    text-decoration: none;
+    color: black;
+    }
+
+    #search{
+        flex-grow: 1;
+    }
+
+    #search input{
+        padding: 0.4rem 0.9rem;
+        background-color: rgb(248, 245, 245);
+        border: 0;
+        border-radius: 100px;
+        width: 100%;
+    }
+
+    #icons ul{
+        display: flex;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        gap: 1rem;
+    }
+
+    #icons ul img{
+        width: 1.5rem;
+    }
+    header{
+        background-color: rgb(247, 243, 234);
+    }
+
+    header .container{
+        display: flex;
+        gap: 1rem;
+        padding: 0 1rem;
+        align-items: center;
+    }
+    
+    #header-title h1{
+        font-size: 2.5rem;
+        text-transform: uppercase;
+        margin-bottom: 0.5rem;
+    }
+
+    #header-title small{
+        color: rgb(172, 166, 166);
+    }
+    #header-title-btn {
+        margin-top: 1rem;
+        display: inline-block;
+        background-color: black;
+        color: white;
+        font-size: 0.8rem;
+        border-radius: 100px;
+        padding: 0.5rem 2rem;
+    }
+
+    #header-stats{
+        ul{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        padding: 0;
+        margin: 1;
+        }
+        li{
+            list-style: none;
+            padding: 0 1rem;
+        }
+        li+li{
+            border-left: 1.5px solid rgb(177, 173, 173);
+        }
+        strong{
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+        small{
+            color: rgb(133, 127, 127);
+            display: block;
+        }
+    }
+
+    #header-img img{
+        max-width: 100%;
+        max-height: 350px;
+    }
+
+    #brands .container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        padding: 1rem;
+        background-color: rgb(255, 255, 255);
+    }
+    #brands img{
+        max-width: 100%;
+        max-height: 100px;
+    }
+
+    #new-arrivals{
+        padding: 1rem 1rem;
+        margin-bottom: 2rem;
+    }
+
+    #new-arrivals h2{
+        text-transform: uppercase;
+        text-align: center;
+        font-size: 2rem;
+    }
+
+    #new-arrivals-list {
+        display: grid;
+         grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 1rem;
+        justify-items: center;
+    }
+
+    #dress-style .container{
+        padding: 1rem 1rem;
+        background-color: rgb(189, 180, 180);
+        margin: 1rem auto;
+        border-radius: 2rem;
+    }
+    
+    #dress-style .container h2{
+        text-transform: uppercase;
+        text-align: center;
+        font-size: 2rem
+    }
+
+    #dress-style-list{
+        display: grid;
+        grid-template-columns: repeat(7, 1fr);
+        gap: 1rem;
+    }
+
+    .dress-style-list-item{
+        height: 250px;
+        background-size: cover;
+        background-position: right center;
+    }
+
+     .dress-style-list-item strong{
+        display: inline-block;
+        padding: 1rem 1rem;
+        font-size: 1.3rem;
+     }
+
+    #dress-style-list-casual{
+        grid-column: span 3/ span 3;
+        background-image: url("https://placehold.co/400x400");
+    }
+
+    #dress-style-list-formal{
+        grid-column: span 4/ span 4;
+        background-image: url("https://placehold.co/400x400");
+    }
+
+    #dress-style-list-party{
+        grid-column: span 4/ span 4;
+        background-image: url("https://placehold.co/400x400");
+    }
+
+    #dress-style-list-gym{
+        grid-column: span 3/ span 3;
+        background-image: url("https://placehold.co/400x400");
+    }
+
+    #reviews{
+        margin-top: 3rem;
+        padding: 0.5rem;
+    }
+
+    #reviews h2{
+        text-transform: uppercase;
+        font-size: 1.5rem;
+    }
+
+    #reviews-items{
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .reviews-items-list{
+        border: 1px solid black;
+        border-radius: 1rem;
+        padding: 1rem 1.5rem;
+    }
+
+    #news-letter .container{
+        margin-top: -2rem;
+        transform: translateY(50%);
+        display: flex;
+        background-color: black;
+        color: white;
+        padding: 1.5rem 3rem;
+        border-radius: 1.5rem;
+        gap: 2rem;
+    }
+
+    #news-letter .container p{
+        margin: 0;
+        flex-grow: 1;
+        font-size: 2rem;
+        text-transform: uppercase;
+        font-weight: bold;
+    }
+    #news-letter .container form{
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #news-letter .container input{
+        padding: 0.8rem 1rem;
+        border-radius: 5rem;
+    }
+
+    #news-letter .container button{
+        padding: 0.8rem 1rem;
+        border-radius: 5rem;
+    }
+
+    footer{
+        background-color: rgb(185, 175, 175);
+        padding-top: 7rem;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    #footer-top{
+        display: flex;
+        gap: 1rem;
+    }
+
+    #footer-brands strong{
+        font-size: 2rem;
+    }
+
+    #footer-brands p{
+        color: rgb(77, 75, 75);
+    }
+
+    #footer-links{
+        flex-grow: 1;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        font-size: 0.9rem; 
+        white-space: nowrap;
+        gap: 1rem;
+    }
+
+    #footer-links ul{
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+
+    }
+
+    #footer-links li{
+        list-style-type: none;
+    }
+
+    #footer-links a{
+        text-decoration: none;
+        color: rgb(69, 68, 71);
+    }
+
+    #footer-bottom{
+        border-top: 1px solid black;
+        margin-top: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+     #footer-bottom ul{
+        padding: 0;
+        margin: 0;
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    #footer-bottom li{
+        list-style-type: none;
+    }
+
+    @media (max-width : 768px) {
+        #links, #search{
+            display: none;
+        }
+        #icons{
+            margin-left: auto;
+        }
+        header .container{
+            flex-direction: column;
+            align-items: center;
+        }
+        #dress-style-list{
+            grid-template-columns: 1fr;
+        }
+        
+        #dress-style-list-casual,
+        #dress-style-list-formal,
+        #dress-style-list-party,
+        #dress-style-list-gym {
+            grid-column: span 1 / span 1 ;
+        }
+        #reviews-items{
+            grid-template-columns: 1fr;
+        }
+        #news-letter .container{
+            flex-direction: column;
+            margin-top: -6rem;
+            margin-left: 0.80rem;
+            margin-right: 0.80rem;
+        }
+
+        footer{
+            padding-top: 11rem;
+        }
+        #footer-top{
+            flex-direction: column;
+        }
+        #footer-links{
+            grid-template-columns: repeat(2,1fr);
+        }
+        #footer-bottom{
+            flex-direction: column;
+        }
+</style>

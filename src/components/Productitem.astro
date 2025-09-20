@@ -1,0 +1,32 @@
+---
+const { name, price, star, img } = Astro.props
+---
+
+<div class="product-item">
+    <img src={img} alt={name}/>
+    <h3>{name}</h3>
+    <section>
+        ⭐⭐⭐⭐⭐
+    </section>
+    <small>{star}</small>
+    <strong>{price}</strong>
+</div>
+
+<style>
+    .product-item{
+        display: flex;
+        flex-direction: column;
+    }
+    .product-item img{
+        border-radius: 1rem;
+    }
+    .product-item h3{
+        font-weight: bold;
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    .product-item strong{
+        display: inline-block;
+        margin-top: 0.5rem;
+    }
+</style>
